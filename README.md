@@ -123,6 +123,7 @@
 | [3731-find-missing-elements](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3875-construct-uniform-parity-array-i) |
@@ -665,6 +666,7 @@
 | [3620-network-recovery-pathways](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3620-network-recovery-pathways) |
 | [3665-twisted-mirror-path-count](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Topological Sort
