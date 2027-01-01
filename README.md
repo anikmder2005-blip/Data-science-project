@@ -360,6 +360,7 @@
 | [0069-sqrtx](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -1102,4 +1103,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anikmder2005-blip/Data-science-project/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anikmder2005-blip/Data-science-project/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
